@@ -1,5 +1,18 @@
 # Systems portfolio
 
+Three Python examples covering checkpoint verification, key-value log replay and movie ranking.
+
+[Try the interactive example ↗](https://shourya251206.github.io/Shourya251206/#systems)
+
+![Illustrative example using sample data](https://raw.githubusercontent.com/Shourya251206/Shourya251206/main/systems.gif)
+
+```mermaid
+flowchart LR
+    Commands --> Replay --> State
+```
+
+
+
 These three small Python prototypes cover checkpoint recovery, command replay, and recommendation ranking. Run the examples below from the repository root with Python 3.11 or newer. They use only the standard library.
 
 ```sh
